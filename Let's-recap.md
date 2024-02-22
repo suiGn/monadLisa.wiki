@@ -1,4 +1,4 @@
-# Let's recap where we left off with your project:
+# 22 FEB 2024 Let's recap where we left off with your project:
 
 **Database Setup for MonadLisa:** You've decided to create a PostgreSQL database named LisaMemory on the same virtual machine where MonadLisa is running. This decision aligns with your preference for control and simplicity, allowing you to manage everything directly from a terminal.
 
